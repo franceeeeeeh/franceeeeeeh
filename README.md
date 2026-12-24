@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="Francesco Pallotta — Python, local AI and systems" width="100%">
-</div>
-
 # Hi, I'm Francesco.
 
 I'm an ITS student at **Machina Lonati**, studying digital innovation of business processes with AI. I enjoy building software, understanding how AI runs on real hardware, and exploring the systems behind the tools we use every day.
