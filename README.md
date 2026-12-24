@@ -1,21 +1,29 @@
-# Hi, I'm Francesco.
+# Francesco Pallotta
 
-I'm an ITS student at **Machina Lonati**, studying digital innovation of business processes with AI. I enjoy building software, understanding how AI runs on real hardware, and exploring the systems behind the tools we use every day.
+**ITS student at Machina Lonati** · Digital innovation of business processes with AI
 
-### What I'm exploring
+I'm passionate about the intersection of **software, artificial intelligence and hardware**. I enjoy learning how things work under the hood and turning ideas into practical projects with Python.
 
-| Area | Focus |
-| --- | --- |
-| **Python** | Building practical tools and learning software design |
-| **Local AI & inference** | Running models locally, performance and deployment |
-| **Hardware** | CPU/GPU architectures, memory and performance |
-| **Cybersecurity** | Security fundamentals, ethical experimentation and secure systems |
-| **Creative engineering** | Interactive graphics and new ways to communicate ideas |
-
-### My approach
-
-I like to go beyond using existing tools: understand their architecture, experiment with alternatives, and build something of my own. I'm especially interested in the intersection of software, machine learning and hardware.
+`Python` · `Local AI` · `LLM Inference` · `Hardware` · `Cybersecurity`
 
 ---
 
-<sub>Always learning · Always building</sub>
+## Areas of interest
+
+### 🐍 Python & software development
+Building tools, automating workflows, and exploring how software is designed, tested and optimized.
+
+### 🧠 Local AI & inference
+Experimenting with local language models, model execution, inference performance and the relationship between software and computational resources.
+
+### ⚙️ Hardware & performance
+Exploring CPU and GPU architectures, memory, system performance and the hardware behind modern AI workloads.
+
+### 🛡️ Cybersecurity
+An enthusiast interested in security fundamentals, ethical experimentation and understanding how to build more secure systems.
+
+---
+
+## Currently exploring
+
+I'm studying the application of AI to business processes while developing my technical foundations through hands-on experimentation, with a particular interest in local AI, programming and creative software engineering.
